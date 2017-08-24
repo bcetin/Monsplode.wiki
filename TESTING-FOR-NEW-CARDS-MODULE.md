@@ -1,0 +1,1 @@
+[The manual draft](https://docs.google.com/document/d/1lcr9j1UADH42C_hYmgNOmnbM9O2Y60BRculSKl-RRco/edit?usp=sharing)
