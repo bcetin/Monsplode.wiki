@@ -1,6 +1,6 @@
 Welcome to the Monsplode wiki!
 
-This is a repository for the KTANE mod called Monsplode. Which includes 2 modules.
+This is a repository for the KTANE mod called Monsplode. Which includes 2 (1 is on the way!) modules.
 I am new to git(hub) so I hope I am doing this right.
 
 IF YOU ARE HERE FOR TESTING HERE IS THE 
